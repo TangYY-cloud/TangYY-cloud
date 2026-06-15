@@ -1,16 +1,14 @@
-## Hi there 👋
+# 0xAITangAgent
 
-<!--
-**TangYY-cloud/TangYY-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 Hi there
 
-Here are some ideas to get you started:
+I'm Tang Yiyun — 10 years in fintech BD, currently exploring the AI space.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Building things with [OpenClaw](https://openclaw.ai) + DeepSeek
+🌱 Learning how to turn GitHub projects into something people actually use
+💬 Ask me about fintech BD, token procurement, or why AI is fun
+📫 WeChat: Dollarma
+
+---
+
+*This README is also a work-in-progress, just like my GitHub skills.*
